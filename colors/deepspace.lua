@@ -97,7 +97,7 @@ set_hl('PreProc',       { fg = c.constant })
 set_hl('Special',       { fg = c.fg })
 
 set_hl('Error',         { fg = c.error })
-set_hl('Todo',          { fg = c.todo, bg = c.comment })
+set_hl('Todo',          { fg = c.todo })
 
 -- LSP / Neovim diagnostic groups
 set_hl('DiagnosticError',   { fg = c.error })
